@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de usuario</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Cadastro de usuario</h1>
+
+  <form id="formulario">
+    <label for="usuario">usuario</label>
+    <input id="usuario" required>
+
+    <label for="email">e-mail</label>
+    <input id="email" type="email" required>
+
+    <label for="senha">senha</label>
+    <input id="senha" type="password" required>
+
+    <label for="confirmacao">confirme a senha</label>
+    <input id="confirmacao" type="password" required>
+
+    <label for="idade">idade</label>
+    <input id="idade" type="number" required>
+
+    <label><input type="checkbox" required> aceito os termos</label>
+    <button type="submit">cadastrar</button>
+  </form>
+  <p id="mensagem"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
